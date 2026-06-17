@@ -1,0 +1,76 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "countryName": "India",
+      "capital": "New Delhi",
+      "population": 1400000000,
+      "interestingFacts": "India is home to the world's largest film industry, Bollywood.",
+      "flag": "https://flagcdn.com/in.svg",
+      "imageUrl": "https://images.unsplash.com/photo-1527912977115-3c043175e5db"
+    },
+    {
+      "id": 2,
+      "countryName": "United States",
+      "capital": "Washington, D.C.",
+      "population": 331000000,
+      "interestingFacts": "The U.S. has the world's largest economy and a diverse culture.",
+      "flag": "https://flagcdn.com/us.svg",
+      "imageUrl": ""
+    },
+    {
+      "id": 3,
+      "countryName": "Japan",
+      "capital": "Tokyo",
+      "population": 125800000,
+      "interestingFacts": "Japan has more than 6,800 islands, with Honshu being the largest.",
+      "flag": "https://flagcdn.com/jp.svg",
+      "imageUrl": ""
+    },
+    {
+      "id": 4,
+      "countryName": "Brazil",
+      "capital": "Brasília",
+      "population": 213000000,
+      "interestingFacts": "Brazil is home to the Amazon Rainforest, the largest tropical rainforest in the world.",
+      "flag": "https://flagcdn.com/br.svg",
+      "imageUrl": ""
+    },
+    {
+      "id": 5,
+      "countryName": "France",
+      "capital": "Paris",
+      "population": 67390000,
+      "interestingFacts": "France is the most visited country in the world.",
+      "flag": "https://flagcdn.com/fr.svg",
+      "imageUrl": ""
+    },
+    {
+      "id": 6,
+      "countryName": "Australia",
+      "capital": "Canberra",
+      "population": 25690000,
+      "interestingFacts": "Australia is home to the world's largest coral reef, the Great Barrier Reef.",
+      "flag": "https://flagcdn.com/au.svg",
+      "imageUrl": ""
+    },
+    {
+      "id": 7,
+      "countryName": "Canada",
+      "capital": "Ottawa",
+      "population": 38010000,
+      "interestingFacts": "Canada has more lakes than any other country in the world.",
+      "flag": "https://flagcdn.com/ca.svg",
+      "imageUrl": ""
+    },
+    {
+      "id": 8,
+      "countryName": "Germany",
+      "capital": "Berlin",
+      "population": 83240000,
+      "interestingFacts": "Germany is famous for its castles, beer, and the Autobahn highways.",
+      "flag": "https://flagcdn.com/de.svg",
+      "imageUrl": ""
+    }
+  ]
+}
