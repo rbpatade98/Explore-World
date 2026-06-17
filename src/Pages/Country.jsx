@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { getCountryData } from "../api/postApi";
+import { getCountryData } from "../api/postAPI";
 import "../App.css"; // import modern CSS
 
 export const Country = () => {
